@@ -1,0 +1,47 @@
+# Run the CTA collector automatically every 5 minutes on GitHub
+name: Collect CTA arrivals
+
+on:
+  schedule:
+    - cron: "2-59/5 * * * *"   # every 5 min (minute 2, 7, 12...). Not at :00 = GitHub busiest then.
+  workflow_dispatch:            # adds a "Run workflow" button to test by hand
+
+permissions:
+  contents: write               # allow it to save new data files into the repo
+
+concurrency:
+  group: collector              # only one run at a time, so runs never fight
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest      # borrow a Linux computer from GitHub
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4          # copy your repo onto the borrowed computer
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install tools
+        run: pip install -r requirements.txt
+
+      - name: Run the collector
+        env:
+          CTA_API_KEY: ${{ secrets.CTA_API_KEY }}   # key comes from GitHub Secrets, never from code
+        run: python fetch_arrivals.py
+
+      - name: Save new data to the repo
+        run: |
+          git config user.name "cta-collector-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No new data this run."
+          else
+            git commit -m "Add CTA arrivals data"
+            git pull --rebase
+            git push
+          fi

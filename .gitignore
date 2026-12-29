@@ -1,0 +1,6 @@
+.env
+cta.db
+cta_all.db
+response_*.json
+collector.log
+__pycache__/
