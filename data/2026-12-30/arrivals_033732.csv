@@ -1,0 +1,8 @@
+collected_at,station_id,station_name,stop_id,stop_desc,run_number,route,destination,direction,predicted_at,arrival_time,is_approaching,is_scheduled,is_delayed,is_fault,lat,lon
+2026-12-30T03:37:32,40380,Clark/Lake,30375,Subway service toward O'Hare,239,Blue,O'Hare,1,2026-12-30T03:37:20,2026-12-30T03:39:20,0,0,0,0,41.88007,-87.62936
+2026-12-30T03:37:32,40380,Clark/Lake,30374,Subway service toward Forest Park,154,Blue,Forest Park,5,2026-12-30T03:37:01,2026-12-30T03:41:01,0,0,0,0,41.89528,-87.65393
+2026-12-30T03:37:32,40380,Clark/Lake,30375,Subway service toward O'Hare,201,Blue,O'Hare,1,2026-12-30T03:37:16,2026-12-30T03:55:16,0,0,0,0,41.87449,-87.70553
+2026-12-30T03:37:32,40380,Clark/Lake,30074,Service at Inner Loop platform,701,Org,Midway,5,2026-12-30T03:37:24,2026-12-30T03:59:24,0,0,0,0,41.80481,-87.68161
+2026-12-30T03:37:32,40380,Clark/Lake,30374,Subway service toward Forest Park,101,Blue,Forest Park,5,2026-12-30T03:37:22,2026-12-30T04:02:22,0,0,0,0,41.97063,-87.76089
+2026-12-30T03:37:32,40380,Clark/Lake,30375,Subway service toward O'Hare,202,Blue,O'Hare,1,2026-12-30T03:37:25,2026-12-30T04:11:25,0,0,0,0,41.87166,-87.78649
+2026-12-30T03:37:32,40380,Clark/Lake,30074,Service at Inner Loop platform,001,G,63rd Street,5,2026-12-30T03:37:27,2026-12-30T04:15:27,0,1,0,0,,
