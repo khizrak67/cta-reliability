@@ -1,0 +1,25 @@
+collected_at,station_id,station_name,stop_id,stop_desc,run_number,route,destination,direction,predicted_at,arrival_time,is_approaching,is_scheduled,is_delayed,is_fault,lat,lon
+2026-12-29T20:20:22,40380,Clark/Lake,30075,Service at Outer Loop platform,437,Brn,Kimball,1,2026-12-29T20:19:42,2026-12-29T20:23:42,0,0,0,0,41.87694,-87.62738
+2026-12-29T20:20:22,40380,Clark/Lake,30375,Subway service toward O'Hare,224,Blue,O'Hare,1,2026-12-29T20:19:52,2026-12-29T20:24:52,0,0,0,0,41.87557,-87.63357
+2026-12-29T20:20:22,40380,Clark/Lake,30374,Subway service toward Forest Park,232,Blue,Forest Park,5,2026-12-29T20:19:55,2026-12-29T20:24:55,0,0,0,0,41.89851,-87.65897
+2026-12-29T20:20:22,40380,Clark/Lake,30074,Service at Inner Loop platform,721,Org,Midway,5,2026-12-29T20:19:49,2026-12-29T20:24:49,0,0,0,0,41.87691,-87.6282
+2026-12-29T20:20:22,40380,Clark/Lake,30074,Service at Inner Loop platform,323,Pink,54th/Cermak,5,2026-12-29T20:19:43,2026-12-29T20:27:43,0,0,0,0,41.88574,-87.63089
+2026-12-29T20:20:22,40380,Clark/Lake,30374,Subway service toward Forest Park,139,Blue,Forest Park,5,2026-12-29T20:19:55,2026-12-29T20:28:55,0,0,0,0,41.91427,-87.68446
+2026-12-29T20:20:22,40380,Clark/Lake,30075,Service at Outer Loop platform,016,G,Harlem/Lake,1,2026-12-29T20:19:51,2026-12-29T20:28:51,0,0,0,0,41.88574,-87.63089
+2026-12-29T20:20:22,40380,Clark/Lake,30075,Service at Outer Loop platform,429,Brn,Kimball,1,2026-12-29T20:19:14,2026-12-29T20:29:14,0,0,0,0,41.8903,-87.63548
+2026-12-29T20:20:22,40380,Clark/Lake,30074,Service at Inner Loop platform,018,G,Cottage Grove,5,2026-12-29T20:19:52,2026-12-29T20:30:52,0,0,0,0,41.88436,-87.69232
+2026-12-29T20:20:22,40380,Clark/Lake,30075,Service at Outer Loop platform,432,Brn,Kimball,1,2026-12-29T20:19:51,2026-12-29T20:34:51,0,0,0,0,41.88574,-87.63089
+2026-12-29T20:20:22,40380,Clark/Lake,30074,Service at Inner Loop platform,321,Pink,54th/Cermak,5,2026-12-29T20:19:59,2026-12-29T20:36:59,0,0,0,0,41.85428,-87.69478
+2026-12-29T20:20:22,40380,Clark/Lake,30375,Subway service toward O'Hare,225,Blue,O'Hare,1,2026-12-29T20:19:57,2026-12-29T20:37:57,0,0,0,0,41.87449,-87.70553
+2026-12-29T20:20:22,40380,Clark/Lake,30374,Subway service toward Forest Park,140,Blue,Forest Park,5,2026-12-29T20:19:56,2026-12-29T20:37:56,0,0,0,0,41.94644,-87.71833
+2026-12-29T20:20:22,40380,Clark/Lake,30075,Service at Outer Loop platform,622,G,Harlem/Lake,1,2026-12-29T20:19:52,2026-12-29T20:39:52,0,0,0,0,41.81646,-87.61904
+2026-12-29T20:20:22,40380,Clark/Lake,30074,Service at Inner Loop platform,613,G,Ashland/63rd,5,2026-12-29T20:19:58,2026-12-29T20:40:58,0,0,0,0,41.88716,-87.75499
+2026-12-29T20:20:22,40380,Clark/Lake,30074,Service at Inner Loop platform,722,Org,Midway,5,2026-12-29T20:19:53,2026-12-29T20:41:53,0,0,0,0,41.80617,-87.67969
+2026-12-29T20:20:22,40380,Clark/Lake,30375,Subway service toward O'Hare,133,Blue,O'Hare,1,2026-12-29T20:19:47,2026-12-29T20:44:47,0,0,0,0,41.87164,-87.74335
+2026-12-29T20:20:22,40380,Clark/Lake,30075,Service at Outer Loop platform,435,Brn,Kimball,1,2026-12-29T20:19:47,2026-12-29T20:44:47,0,0,0,0,41.93251,-87.65312
+2026-12-29T20:20:22,40380,Clark/Lake,30374,Subway service toward Forest Park,233,Blue,Forest Park,5,2026-12-29T20:19:55,2026-12-29T20:46:55,0,0,0,0,41.97699,-87.77432
+2026-12-29T20:20:22,40380,Clark/Lake,30074,Service at Inner Loop platform,023,G,Ashland/63rd,5,2026-12-29T20:16:58,2026-12-29T20:45:58,0,0,0,0,41.88685,-87.80318
+2026-12-29T20:20:22,40380,Clark/Lake,30075,Service at Outer Loop platform,616,G,Harlem/Lake,1,2026-12-29T20:19:47,2026-12-29T20:49:47,0,0,0,0,41.78681,-87.62988
+2026-12-29T20:20:22,40380,Clark/Lake,30375,Subway service toward O'Hare,134,Blue,O'Hare,1,2026-12-29T20:19:58,2026-12-29T20:50:58,0,0,0,0,41.87047,-87.76977
+2026-12-29T20:20:22,40380,Clark/Lake,30374,Subway service toward Forest Park,219,Blue,Forest Park,5,2026-12-29T20:19:34,2026-12-29T20:54:34,0,0,0,0,41.98351,-87.85939
+2026-12-29T20:20:22,40380,Clark/Lake,30075,Service at Outer Loop platform,430,Brn,Kimball,1,2026-12-29T20:19:10,2026-12-29T20:57:10,0,0,0,0,41.96175,-87.67517
