@@ -1,0 +1,26 @@
+collected_at,station_id,station_name,stop_id,stop_desc,run_number,route,destination,direction,predicted_at,arrival_time,is_approaching,is_scheduled,is_delayed,is_fault,lat,lon
+2027-01-01T14:45:18,40380,Clark/Lake,30375,Subway service toward O'Hare,115,Blue,O'Hare,1,2027-01-01T14:44:37,2027-01-01T14:45:37,1,0,0,0,41.88316,-87.62944
+2027-01-01T14:45:18,40380,Clark/Lake,30374,Subway service toward Forest Park,122,Blue,UIC-Halsted,5,2027-01-01T14:44:18,2027-01-01T14:47:18,0,0,0,0,41.89119,-87.64758
+2027-01-01T14:45:18,40380,Clark/Lake,30074,Service at Inner Loop platform,010,G,Ashland/63rd,5,2027-01-01T14:44:58,2027-01-01T14:47:58,0,0,0,0,41.8857,-87.64476
+2027-01-01T14:45:18,40380,Clark/Lake,30375,Subway service toward O'Hare,111,Blue,O'Hare,1,2027-01-01T14:45:02,2027-01-01T14:49:02,0,0,0,0,41.87748,-87.62927
+2027-01-01T14:45:18,40380,Clark/Lake,30374,Subway service toward Forest Park,127,Blue,Forest Park,5,2027-01-01T14:44:26,2027-01-01T14:48:26,0,0,0,0,41.89608,-87.65521
+2027-01-01T14:45:18,40380,Clark/Lake,30075,Service at Outer Loop platform,613,G,Harlem/Lake,1,2027-01-01T14:44:51,2027-01-01T14:50:51,0,0,0,0,41.87268,-87.62677
+2027-01-01T14:45:18,40380,Clark/Lake,30374,Subway service toward Forest Park,123,Blue,UIC-Halsted,5,2027-01-01T14:44:50,2027-01-01T14:51:50,0,0,0,0,41.90652,-87.67246
+2027-01-01T14:45:18,40380,Clark/Lake,30074,Service at Inner Loop platform,713,Org,Midway,5,2027-01-01T14:44:59,2027-01-01T14:54:59,0,0,0,0,41.86543,-87.62656
+2027-01-01T14:45:18,40380,Clark/Lake,30075,Service at Outer Loop platform,414,Brn,Kimball,1,2027-01-01T14:44:41,2027-01-01T14:55:41,0,0,0,0,41.88574,-87.63089
+2027-01-01T14:45:18,40380,Clark/Lake,30075,Service at Outer Loop platform,607,G,Harlem/Lake,1,2027-01-01T14:44:30,2027-01-01T14:57:30,0,0,0,0,41.83168,-87.62588
+2027-01-01T14:45:18,40380,Clark/Lake,30074,Service at Inner Loop platform,609,G,Cottage Grove,5,2027-01-01T14:43:54,2027-01-01T14:56:54,0,0,0,0,41.8849,-87.71652
+2027-01-01T14:45:18,40380,Clark/Lake,30374,Subway service toward Forest Park,210,Blue,Forest Park,5,2027-01-01T14:45:02,2027-01-01T14:59:02,0,0,0,0,41.92528,-87.70238
+2027-01-01T14:45:18,40380,Clark/Lake,30375,Subway service toward O'Hare,108,Blue,O'Hare,1,2027-01-01T14:44:45,2027-01-01T14:59:45,0,0,0,0,41.87559,-87.67854
+2027-01-01T14:45:18,40380,Clark/Lake,30074,Service at Inner Loop platform,710,Org,Midway,5,2027-01-01T14:44:45,2027-01-01T14:59:45,0,0,0,0,41.84689,-87.64815
+2027-01-01T14:45:18,40380,Clark/Lake,30074,Service at Inner Loop platform,308,Pink,54th/Cermak,5,2027-01-01T14:44:33,2027-01-01T15:00:33,0,0,0,0,41.8544,-87.68513
+2027-01-01T14:45:18,40380,Clark/Lake,30375,Subway service toward O'Hare,122,Blue,O'Hare,1,2027-01-01T14:45:06,2027-01-01T15:02:06,0,1,0,0,,
+2027-01-01T14:45:18,40380,Clark/Lake,30075,Service at Outer Loop platform,412,Brn,Kimball,1,2027-01-01T14:44:55,2027-01-01T15:02:55,0,0,0,0,41.91035,-87.64423
+2027-01-01T14:45:18,40380,Clark/Lake,30075,Service at Outer Loop platform,008,G,Harlem/Lake,1,2027-01-01T14:44:27,2027-01-01T15:04:27,0,0,0,0,41.8,-87.61846
+2027-01-01T14:45:18,40380,Clark/Lake,30074,Service at Inner Loop platform,014,G,Ashland/63rd,5,2027-01-01T14:44:12,2027-01-01T15:06:12,0,0,0,0,41.88716,-87.78366
+2027-01-01T14:45:18,40380,Clark/Lake,30374,Subway service toward Forest Park,121,Blue,UIC-Halsted,5,2027-01-01T14:45:00,2027-01-01T15:10:00,0,0,0,0,41.96722,-87.75467
+2027-01-01T14:45:18,40380,Clark/Lake,30375,Subway service toward O'Hare,123,Blue,O'Hare,1,2027-01-01T14:45:06,2027-01-01T15:14:06,0,1,0,0,,
+2027-01-01T14:45:18,40380,Clark/Lake,30075,Service at Outer Loop platform,415,Brn,Kimball,1,2027-01-01T14:44:58,2027-01-01T15:14:58,0,0,0,0,41.94371,-87.67091
+2027-01-01T14:45:18,40380,Clark/Lake,30375,Subway service toward O'Hare,218,Blue,O'Hare,1,2027-01-01T14:44:59,2027-01-01T15:16:59,0,0,0,0,41.87079,-87.77521
+2027-01-01T14:45:18,40380,Clark/Lake,30374,Subway service toward Forest Park,211,Blue,Forest Park,5,2027-01-01T14:44:59,2027-01-01T15:21:59,0,0,0,0,41.98351,-87.85939
+2027-01-01T14:45:18,40380,Clark/Lake,30075,Service at Outer Loop platform,411,Brn,Kimball,1,2027-01-01T14:44:39,2027-01-01T15:23:39,0,0,0,0,41.96617,-87.69827
