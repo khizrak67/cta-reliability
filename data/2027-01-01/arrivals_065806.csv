@@ -1,0 +1,13 @@
+collected_at,station_id,station_name,stop_id,stop_desc,run_number,route,destination,direction,predicted_at,arrival_time,is_approaching,is_scheduled,is_delayed,is_fault,lat,lon
+2027-01-01T06:58:06,40380,Clark/Lake,30075,Service at Outer Loop platform,002,G,Harlem/Lake,1,2027-01-01T06:57:34,2027-01-01T07:02:34,0,0,0,0,41.87452,-87.62655
+2027-01-01T06:58:06,40380,Clark/Lake,30074,Service at Inner Loop platform,302,Pink,54th/Cermak,5,2027-01-01T06:57:29,2027-01-01T07:03:29,0,0,0,0,41.88531,-87.66697
+2027-01-01T06:58:06,40380,Clark/Lake,30074,Service at Inner Loop platform,704,Org,Midway,5,2027-01-01T06:57:23,2027-01-01T07:06:23,0,0,0,0,41.86744,-87.62659
+2027-01-01T06:58:06,40380,Clark/Lake,30074,Service at Inner Loop platform,604,G,Ashland/63rd,5,2027-01-01T06:57:37,2027-01-01T07:08:37,0,0,0,0,41.88422,-87.69623
+2027-01-01T06:58:06,40380,Clark/Lake,30375,Subway service toward O'Hare,207,Blue,O'Hare,1,2027-01-01T06:57:33,2027-01-01T07:09:33,0,0,0,0,41.87568,-87.67159
+2027-01-01T06:58:06,40380,Clark/Lake,30374,Subway service toward Forest Park,107,Blue,Forest Park,5,2027-01-01T06:57:31,2027-01-01T07:10:31,0,0,0,0,41.91973,-87.69322
+2027-01-01T06:58:06,40380,Clark/Lake,30075,Service at Outer Loop platform,407,Brn,Kimball,1,2027-01-01T06:57:42,2027-01-01T07:13:42,0,0,0,0,41.88574,-87.63089
+2027-01-01T06:58:06,40380,Clark/Lake,30075,Service at Outer Loop platform,004,G,Harlem/Lake,1,2027-01-01T06:57:36,2027-01-01T07:17:36,0,0,0,0,41.79759,-87.61838
+2027-01-01T06:58:06,40380,Clark/Lake,30074,Service at Inner Loop platform,705,Org,Midway,5,2027-01-01T06:57:18,2027-01-01T07:20:18,0,0,0,0,41.80617,-87.67969
+2027-01-01T06:58:06,40380,Clark/Lake,30375,Subway service toward O'Hare,209,Blue,O'Hare,1,2027-01-01T06:57:21,2027-01-01T07:24:21,0,0,0,0,41.87089,-87.76076
+2027-01-01T06:58:06,40380,Clark/Lake,30374,Subway service toward Forest Park,203,Blue,Forest Park,5,2027-01-01T06:57:24,2027-01-01T07:25:24,0,0,0,0,41.88574,-87.63089
+2027-01-01T06:58:06,40380,Clark/Lake,30075,Service at Outer Loop platform,401,Brn,Kimball,1,2027-01-01T06:56:34,2027-01-01T07:27:34,0,0,0,0,41.95376,-87.6749
