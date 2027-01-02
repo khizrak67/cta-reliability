@@ -1,0 +1,4 @@
+collected_at,station_id,station_name,stop_id,stop_desc,run_number,route,destination,direction,predicted_at,arrival_time,is_approaching,is_scheduled,is_delayed,is_fault,lat,lon
+2027-01-02T02:33:32,40380,Clark/Lake,30374,Subway service toward Forest Park,151,Blue,Forest Park,5,2027-01-02T02:33:15,2027-01-02T02:39:15,0,0,0,0,41.90092,-87.66274
+2027-01-02T02:33:32,40380,Clark/Lake,30375,Subway service toward O'Hare,236,Blue,O'Hare,1,2027-01-02T02:33:01,2027-01-02T02:56:01,0,0,0,0,41.87389,-87.72566
+2027-01-02T02:33:32,40380,Clark/Lake,30374,Subway service toward Forest Park,152,Blue,Forest Park,5,2027-01-02T02:32:55,2027-01-02T03:00:55,0,0,0,0,41.88574,-87.63089
